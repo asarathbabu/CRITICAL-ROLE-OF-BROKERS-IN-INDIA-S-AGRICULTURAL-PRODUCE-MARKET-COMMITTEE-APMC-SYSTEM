@@ -2,6 +2,7 @@
 # Critical Role of Brokers in India's APMC System
 
 ## Project Overview
+https://github.com/asarathbabu/CRITICAL-ROLE-OF-BROKERS-IN-INDIA-S-AGRICULTURAL-PRODUCE-MARKET-COMMITTEE-APMC-SYSTEM/blob/7a9696e2227c87333c2bc608932654b2129a5cff/Sarath%20APMC%20Final%20report.pdf 
 
 This research project critically examines the role of brokers (commission agents) in India's Agricultural Produce Market Committee (APMC) system, with a specific focus on Nagpur APMC (Kalamna Market). The study evaluates their contribution to agricultural marketing, price discovery, farmer protection, fair trade practices, and operational efficiency.
 
